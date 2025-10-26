@@ -1,0 +1,224 @@
+*{
+  margin: 0;
+  padding: 0;
+
+}
+
+.header{
+  height: 800px;
+  position: relative;
+  background-position: center center;
+  background-image: url(./assets/IN-en-20250929-TRIFECTA-perspective_4cf0c8a1-bd35-4d72-a49f-165021531dde_large.jpg);
+  background-repeat: no-repeat;
+  background-size: max(1200px,100vw);
+}
+
+.shadow{
+  height: 800px;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  background-color: black;
+  opacity: 0.71;
+}
+
+.nav{
+  position: relative;
+}
+
+.logo{
+  position: absolute;
+  margin-left: 140px;
+  margin-top: 10px;
+  z-index: 50;
+}
+
+.button{
+  position: absolute;
+  gap: 10px;
+  right: 180px;
+  top: 30px;
+  z-index: 20;
+}
+
+.hero{
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  position: relative;
+  gap: 20px;
+  text-align: center;
+}
+
+.input{
+  height: 60px; 
+  width:200px;
+  border-radius: 5px;
+  background-color: rgba(40, 39, 39 , 0.3);
+  border: 1px solid gray;
+  padding-left: 20px;
+  font-size: larger;
+  margin: 2px;
+}
+
+body{
+  background-color: black;
+}
+
+.line{
+  height: 7px;
+  background-color: rgb(212, 70, 70);
+  border-top-left-radius: 50% 100%;
+  border-top-right-radius: 50% 100%;
+
+}
+
+.trends{
+ position: relative;
+ height: 200px;
+ width: 100%;
+ display: flex;
+ justify-content: space-evenly;
+ top: 80px;
+ gap: 150px;
+}
+
+.w{
+  margin-left: 10px;
+  margin-top: 50px;
+}
+
+.watch{
+ position: absolute;
+ height: 200px;
+ width: 10%;
+}
+
+.numbers{
+  position: absolute;
+  height: 80px;
+  width: 80px;
+  font-size: xx-large;
+  font-weight: bolder;
+  color: red ;
+  z-index: 20px;
+}
+
+.reasons{
+  height: 300px;
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  padding: 30px 10px 10px;
+  border-radius: 20px;
+  margin-top: 180px;
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.cards{
+  height: 250px;
+  width: 21%;
+  padding: 20px;
+  background: linear-gradient(180deg,#1e1e3f 50%,#220222 100%);
+  border-radius: 15px;
+  box-shadow: 3px 3px 5px rgb(58, 51, 51);
+  position: relative;
+  color: white;
+} 
+
+p{
+  margin-top: 30px;
+}
+
+.pngs{
+  position: absolute;
+  height: 50px;
+  width: 50px;
+  right: 10px;
+  bottom: 15px;
+}
+
+.question{
+  margin-top: 800px;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  margin-left: 40px;
+  background-color: #2e2e2e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+ span{
+  font-size: 2rem;
+  font-weight: 900;
+ }
+
+.answer{
+  display: none;
+}
+
+.content2{
+  margin-left: 300px;
+}
+.content2 p{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.content .search{
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+#search input{
+  padding:20px 300px 20px 10px;
+  font-size: 1.2rem;
+  background-color: rgba(23, 23,23,0.5);
+  border-radius: 5px;
+  border: 1px solid gray;
+  color: white;
+}
+#search .btn{
+  border-radius: 5px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+footer{
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 40px;
+  margin-left: 12vw;
+  margin-right: 12vw;
+  height: 550px;
+  width: 80vw;
+ 
+}
+.call{
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 20px;
+}
+.foot-grid{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+}
+.foot{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+.foot a{
+  color: rgba(255, 255, 255, 0.5);
+  padding-top: 20px;
+}
+#btn3{
+  margin-top: 50px;
+  padding: 5px -10px 5px -10px;
+}
